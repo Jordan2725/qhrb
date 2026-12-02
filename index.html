@@ -1,65 +1,45 @@
 <!DOCTYPE html>
-<html lang="zh-CN"><head>
-<meta charset="utf-8">
+<html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>期货日报 · 在线阅读</title>
+<title>期货日报 · 每日阅读版</title>
 <style>
-:root{--paper:#f6f3ea;--ink:#1f2328;--sub:#6b7280;--line:#ddd6c4;--accent:#8c1c13;--card:#fffdf8}
-*{box-sizing:border-box}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:"Noto Serif SC","Source Han Serif SC","Songti SC",Georgia,"Microsoft YaHei",serif;line-height:1.8}
-.wrap{max-width:860px;margin:0 auto;padding:0 18px 60px}
-header{border-bottom:3px double var(--accent);padding:30px 0 16px;margin-bottom:10px;text-align:center}
-header .name{font-size:40px;font-weight:700;letter-spacing:6px;color:var(--accent)}
-header .en{font-size:11px;letter-spacing:3px;color:var(--sub);text-transform:uppercase}
-header .info{margin-top:8px;font-size:14px;color:#444}
-.btnrow{text-align:center;margin:18px 0 30px}
-.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-size:17px;padding:11px 34px;border-radius:26px;letter-spacing:2px}
-.btn:hover{opacity:.88}
-h2.sec{font-size:17px;color:var(--accent);border-bottom:2px solid var(--accent);padding-bottom:6px;margin:26px 0 16px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
-.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px 16px;text-decoration:none;color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.06)}
-.card:hover{border-color:var(--accent)}
-.c-date{font-size:17px;font-weight:700}
-.c-wd{font-size:13px;color:var(--sub)}
-.c-meta{font-size:12.5px;color:var(--accent);margin-top:6px}
-footer{text-align:center;font-size:12.5px;color:var(--sub);margin-top:36px;border-top:1px solid var(--line);padding-top:14px}
-@media(max-width:600px){.grid{grid-template-columns:1fr 1fr}header .name{font-size:30px}}
-</style></head><body>
-<div class="wrap">
-<header>
-  <div class="name">期货日报</div>
-  <div class="en">Futures Daily · Online Reading</div>
-  <div class="info"><span>国内统一连续出版物号 CN 41-0082</span><span>邮发代号 35-42</span></div>
-</header>
-<div class="btnrow"><a class="btn" href="期货日报_2026-11-30.html">最新一期 · 2026-11-30（总第 7680 期）</a></div>
-<h2 class="sec">往期回顾</h2>
-<div class="grid"><a class="card" href="期货日报_2026-11-27.html">
-  <div class="c-date">2026-11-27</div><div class="c-wd">星期五</div>
-  <div class="c-meta">总第 7679 期 · 8 版 · 30 篇</div>
-</a><a class="card" href="期货日报_2026-11-26.html">
-  <div class="c-date">2026-11-26</div><div class="c-wd">星期四</div>
-  <div class="c-meta">总第 7678 期 · 8 版 · 25 篇</div>
-</a><a class="card" href="期货日报_2026-11-25.html">
-  <div class="c-date">2026-11-25</div><div class="c-wd">星期三</div>
-  <div class="c-meta">总第 7677 期 · 8 版 · 28 篇</div>
-</a><a class="card" href="期货日报_2026-11-23.html">
-  <div class="c-date">2026-11-23</div><div class="c-wd">星期一</div>
-  <div class="c-meta">总第 7675 期 · 8 版 · 29 篇</div>
-</a><a class="card" href="期货日报_2026-11-20.html">
-  <div class="c-date">2026-11-20</div><div class="c-wd">星期五</div>
-  <div class="c-meta">总第 7674 期 · 8 版 · 29 篇</div>
-</a><a class="card" href="期货日报_2026-11-19.html">
-  <div class="c-date">2026-11-19</div><div class="c-wd">星期四</div>
-  <div class="c-meta">总第 7673 期 · 8 版 · 29 篇</div>
-</a><a class="card" href="期货日报_2026-11-18.html">
-  <div class="c-date">2026-11-18</div><div class="c-wd">星期三</div>
-  <div class="c-meta">总第 7672 期 · 8 版 · 30 篇</div>
-</a><a class="card" href="期货日报_2026-11-17.html">
-  <div class="c-date">2026-11-17</div><div class="c-wd">星期二</div>
-  <div class="c-meta">总第 7671 期 · 8 版 · 30 篇</div>
-</a><a class="card" href="期货日报_2026-11-16.html">
-  <div class="c-date">2026-11-16</div><div class="c-wd">星期一</div>
-  <div class="c-meta">总第 7670 期 · 8 版 · 28 篇</div>
-</a></div>
-<footer>完整版每天 08:40 云端生成 · 数据来源：期货日报电子版 epaper.qhrb.com.cn</footer>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#f6f3ea;color:#1f2328;font-family:"Songti SC","Noto Serif SC","SimSun",serif;
+padding:24px 16px;min-height:100vh}
+.wrap{max-width:640px;margin:0 auto}
+.masthead{text-align:center;padding:26px 0 20px;border-bottom:3px double #8c1c13;margin-bottom:22px}
+.masthead h1{font-size:34px;letter-spacing:8px;color:#8c1c13;font-weight:700}
+.masthead .sub{font-size:13px;color:#6b7280;margin-top:8px;letter-spacing:2px}
+.btn-latest{display:block;background:#8c1c13;color:#f6f3ea;text-align:center;padding:14px 0;
+border-radius:6px;text-decoration:none;font-size:18px;letter-spacing:4px;margin-bottom:6px}
+.btn-latest:hover{opacity:.9}
+.latest-info{text-align:center;font-size:13px;color:#6b7280;margin-bottom:26px}
+.section{font-size:15px;color:#8c1c13;letter-spacing:3px;margin:18px 0 12px;border-bottom:1px solid #ddd6c4;padding-bottom:6px}
+.grid{display:flex;flex-direction:column;gap:10px}
+.card{background:#fffdf8;border:1px solid #ddd6c4;border-radius:6px}
+.card-link{display:block;padding:14px 18px;text-decoration:none;color:#1f2328}
+.card-link:hover{background:#f6f3ea}
+.date{font-size:16px;font-weight:700}
+.wd{font-size:12px;color:#6b7280;margin-top:2px}
+.meta{font-size:13px;color:#8c1c13;margin-top:4px}
+@media (min-width:600px){.grid{display:grid;grid-template-columns:1fr 1fr}}
+footer{text-align:center;font-size:12px;color:#6b7280;margin-top:36px}
+</style></head>
+<body><div class="wrap">
+<div class="masthead"><h1>期货日报</h1><div class="sub">FUTURES DAILY · 每日阅读版</div></div>
+<a class="btn-latest" href="期货日报_2026-12-02.html">最新一期</a>
+<div class="latest-info">2026-12-02 星期三 · 总第 7682 期 · 8 版 · 33 篇</div>
+<div class="section">往期回顾</div>
+<div class="grid">
+<div class="card"><a href="期货日报_2026-11-30.html" class="card-link"><div class="date">2026-11-30</div><div class="wd">星期一</div><div class="meta">总第 7680 期 · 36 版 · 117 篇</div></a></div>
+<div class="card"><a href="期货日报_2026-11-27.html" class="card-link"><div class="date">2026-11-27</div><div class="wd">星期五</div><div class="meta">总第 7679 期 · 8 版 · 30 篇</div></a></div>
+<div class="card"><a href="期货日报_2026-11-26.html" class="card-link"><div class="date">2026-11-26</div><div class="wd">星期四</div><div class="meta">总第 7678 期 · 8 版 · 25 篇</div></a></div>
+<div class="card"><a href="期货日报_2026-11-25.html" class="card-link"><div class="date">2026-11-25</div><div class="wd">星期三</div><div class="meta">总第 7677 期 · 8 版 · 28 篇</div></a></div>
+<div class="card"><a href="期货日报_2026-11-23.html" class="card-link"><div class="date">2026-11-23</div><div class="wd">星期一</div><div class="meta">总第 7675 期 · 8 版 · 29 篇</div></a></div>
+<div class="card"><a href="期货日报_2026-11-20.html" class="card-link"><div class="date">2026-11-20</div><div class="wd">星期五</div><div class="meta">总第 7674 期 · 8 版 · 29 篇</div></a></div>
+<div class="card"><a href="期货日报_2026-11-19.html" class="card-link"><div class="date">2026-11-19</div><div class="wd">星期四</div><div class="meta">总第 7673 期 · 8 版 · 29 篇</div></a></div>
+<div class="card"><a href="期货日报_2026-11-18.html" class="card-link"><div class="date">2026-11-18</div><div class="wd">星期三</div><div class="meta">总第 7672 期 · 8 版 · 30 篇</div></a></div>
+<div class="card"><a href="期货日报_2026-11-17.html" class="card-link"><div class="date">2026-11-17</div><div class="wd">星期二</div><div class="meta">总第 7671 期 · 8 版 · 30 篇</div></a></div>
+</div>
+<footer>完整版每天 08:40 云端生成 · 保留最近 10 期</footer>
 </div></body></html>
